@@ -1,0 +1,178 @@
+// @ts-nocheck
+const imgSlotPersonaF = `${import.meta.env.BASE_URL}assets/figma/5c0ea4297cf17bc1.png`;
+const imgSlotThumbUiux = `${import.meta.env.BASE_URL}assets/figma/92134002f4a04173.png`;
+const imgSlotThumbCode = `${import.meta.env.BASE_URL}assets/figma/cfd1e88b4311578d.png`;
+const imgSlotThumbData = `${import.meta.env.BASE_URL}assets/figma/42bca7e89543b824.png`;
+const imgEllipse = `${import.meta.env.BASE_URL}assets/figma/2c2774b69bb77e96.svg`;
+const imgEllipse1 = `${import.meta.env.BASE_URL}assets/figma/45cf98f476556b5b.svg`;
+const imgVector = `${import.meta.env.BASE_URL}assets/figma/051ab6c8f66a5391.svg`;
+const imgVector1 = `${import.meta.env.BASE_URL}assets/figma/d09b085c496637a5.svg`;
+const imgVector2 = `${import.meta.env.BASE_URL}assets/figma/e8f28b581203e6ca.svg`;
+const imgVector3 = `${import.meta.env.BASE_URL}assets/figma/61d505bcd8daa70f.svg`;
+const imgVector4 = `${import.meta.env.BASE_URL}assets/figma/0c3c4ce8f7180bba.svg`;
+
+export default function Node_305_5070() {
+  return (
+    <div className="relative size-full" data-node-id="305:5070" data-name="Screen 04 — Home Dashboard">
+      <div className="absolute bg-[#086b68] content-stretch flex items-start left-0 overflow-clip px-[10px] py-[4px] rounded-[999px] shadow-[4px_4px_10px_0px_#b8ab9457,-4px_-4px_8px_0px_#ffffffe6] top-[2px]" data-node-id="305:5071" data-name="Frame">
+        <p className="[word-break:break-word] font-['Manrope'] font-bold font-bold leading-[normal] relative shrink-0 text-[11px] text-white whitespace-nowrap" data-node-id="305:5072">
+          04
+        </p>
+      </div>
+      <p className="[word-break:break-word] absolute font-['Manrope'] font-bold font-bold leading-[normal] left-[46px] text-[#252a28] text-[15px] top-[4px] whitespace-nowrap" data-node-id="305:5073">
+        Home Dashboard
+      </p>
+      <div className="absolute bg-[#202523] h-[544px] left-0 rounded-[42px] shadow-[12px_14px_28px_0px_#ada18a6b,-10px_-10px_22px_0px_#fffffff2] top-[38px] w-[264px]" data-node-id="305:5074" data-name="Phone Mockup 04">
+        <div className="absolute bg-[#f8f3e9] h-[520px] left-[12px] overflow-clip rounded-[32px] top-[12px] w-[240px]" data-node-id="305:5075" data-name="Screen Viewport">
+          <div className="absolute bg-[#f8f3e9] h-[519.385px] left-0 overflow-clip rounded-[24.615px] top-0 w-[240px]" data-node-id="305:5076" data-name="04 · Home Dashboard">
+            <div className="absolute h-[29.538px] left-0 overflow-clip top-0 w-[240px]" data-node-id="305:5077" data-name="StatusBar">
+              <p className="[word-break:break-word] absolute font-['Manrope'] font-bold font-bold leading-[normal] left-[17.23px] text-[#252a28] text-[8.615px] top-[9.85px] whitespace-nowrap" data-node-id="305:5078">
+                9:41
+              </p>
+              <div className="absolute bg-[#252a28] h-[16px] left-[86.15px] rounded-[60.923px] top-[6.77px] w-[67.692px]" data-node-id="305:5079" data-name="Rectangle" />
+              <p className="[word-break:break-word] absolute font-['Manrope'] font-bold font-bold leading-[normal] left-[192px] text-[#252a28] text-[6.769px] top-[10.46px] whitespace-pre" data-node-id="305:5080">{`5G  100%`}</p>
+            </div>
+            <div className="absolute bg-[#252a2840] h-[3.077px] left-[78.77px] rounded-[60.923px] top-[509.54px] w-[82.462px]" data-node-id="305:5081" data-name="HomeIndicator" />
+            <p className="[word-break:break-word] absolute font-['Plus_Jakarta_Sans'] font-extrabold font-extrabold leading-[normal] left-[14.77px] text-[#252a28] text-[12.308px] top-[41.85px] whitespace-nowrap" data-node-id="305:5082">
+              Good Morning, Ananya
+            </p>
+            <p className="[word-break:break-word] absolute font-['Manrope'] font-bold font-bold leading-[normal] left-[14.77px] text-[#086b68] text-[7.385px] top-[60.31px] whitespace-nowrap" data-node-id="305:5083">
+              Day 14 Learning Streak 🔥
+            </p>
+            <div className="absolute bg-[#faf6ee] border-[#ffffffb3] border-[0.615px] border-solid left-[196.92px] overflow-clip rounded-[60.923px] shadow-[4.923px_4.923px_11.077px_0px_#b5a89161,-4.308px_-4.308px_8.615px_0px_#ffffffeb] size-[28.308px] top-[41.85px]" data-node-id="305:5084" data-name="Frame">
+              <div className="absolute left-[1.23px] size-[24.615px] top-[1.23px]" data-node-id="305:5085" data-name="slot/persona_f">
+                <img alt="" className="absolute block inset-0 max-w-none size-full" height="24.615" src={imgSlotPersonaF} width="24.615" />
+              </div>
+            </div>
+            <div className="absolute bg-[#faf6ee] border-[#ffffffb3] border-[0.615px] border-solid h-[82.462px] left-[14.77px] overflow-clip rounded-[14.769px] shadow-[4.923px_4.923px_11.077px_0px_#b5a89161,-4.308px_-4.308px_8.615px_0px_#ffffffeb] top-[81.23px] w-[210.462px]" data-node-id="305:5086" data-name="Frame">
+              <p className="[word-break:break-word] absolute font-['Manrope'] font-extrabold font-extrabold leading-[normal] left-[11.69px] text-[#92958c] text-[6.154px] top-[10.46px] whitespace-nowrap" data-node-id="305:5087">{`TODAY'S FOCUS`}</p>
+              <p className="[word-break:break-word] absolute font-['Plus_Jakarta_Sans'] font-extrabold font-extrabold leading-[normal] left-[11.69px] text-[#252a28] text-[13.538px] top-[22.77px] whitespace-nowrap" data-node-id="305:5088">
+                24 / 30 mins
+              </p>
+              <p className="[word-break:break-word] absolute font-['Roboto'] font-normal font-normal leading-[normal] left-[11.69px] text-[#086b68] text-[7.385px] top-[43.69px] whitespace-nowrap" data-node-id="305:5089" style={{ fontVariationSettings: '"wdth" 100' }}>
+                6 mins left to unlock +50 XP
+              </p>
+              <div className="absolute h-[17.231px] left-[11.69px] overflow-clip rounded-[60.923px] top-[57.23px] w-[60.308px]" data-node-id="305:5090" data-name="Frame">
+                <div aria-hidden={true} className="absolute bg-[#ede6d7] inset-0 pointer-events-none rounded-[60.923px]" />
+                <p className="-translate-x-1/2 [word-break:break-word] absolute font-['Manrope'] font-extrabold font-extrabold h-[12.308px] leading-[normal] left-[30.15px] text-[#086b68] text-[6.769px] text-center top-[3.69px] w-[60.308px]" data-node-id="305:5091">
+                  +2,450 XP
+                </p>
+                <div className="absolute inset-0 pointer-events-none rounded-[inherit] shadow-[inset_-2.462px_-2.462px_4.923px_0px_#ffffffd9,inset_2.462px_2.462px_4.923px_0px_#b0a38c6b]" />
+              </div>
+              <div className="absolute left-[144.62px] size-[51.692px] top-[14.77px]" data-node-id="305:5092" data-name="Ellipse">
+                <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgEllipse} />
+              </div>
+              <div className="absolute left-[144.62px] size-[51.692px] top-[14.77px]" data-node-id="305:5093" data-name="Ellipse">
+                <img alt="" className="absolute block inset-0 max-w-none size-full" src={imgEllipse1} />
+              </div>
+              <p className="-translate-x-1/2 [word-break:break-word] absolute font-['Manrope'] font-extrabold font-extrabold h-[12.308px] leading-[normal] left-[170.46px] text-[#252a28] text-[9.846px] text-center top-[33.85px] w-[51.692px]" data-node-id="305:5094">
+                80%
+              </p>
+            </div>
+            <p className="[word-break:break-word] absolute font-['Manrope'] font-extrabold font-extrabold leading-[normal] left-[14.77px] text-[#252a28] text-[9.846px] top-[176px] whitespace-nowrap" data-node-id="305:5095">
+              Continue Learning
+            </p>
+            <div className="absolute bg-[#faf6ee] border-[#ffffffb3] border-[0.615px] border-solid h-[99.692px] left-[14.77px] overflow-clip rounded-[13.538px] shadow-[4.923px_4.923px_11.077px_0px_#b5a89161,-4.308px_-4.308px_8.615px_0px_#ffffffeb] top-[196.92px] w-[210.462px]" data-node-id="305:5096" data-name="Frame">
+              <div className="absolute h-[77.538px] left-[9.23px] rounded-[9.846px] top-[10.46px] w-[67.692px]" data-node-id="305:5097" data-name="slot/thumb_uiux">
+                <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none rounded-[9.846px] size-full" src={imgSlotThumbUiux} />
+              </div>
+              <p className="[word-break:break-word] absolute font-['Manrope'] font-extrabold font-extrabold leading-[normal] left-[86.77px] text-[#086b68] text-[6.154px] top-[11.69px] whitespace-nowrap" data-node-id="305:5098">
+                UI/UX DESIGN
+              </p>
+              <div className="[word-break:break-word] absolute font-['Manrope'] font-extrabold font-extrabold h-[12.308px] leading-[0] left-[86.77px] text-[#252a28] text-[9.846px] top-[24px] w-[113.231px]" data-node-id="305:5099">
+                <p className="leading-[normal] mb-0">Soft Neumorphic</p>
+                <p className="leading-[normal]">Design Systems</p>
+              </div>
+              <p className="[word-break:break-word] absolute font-['Roboto'] font-normal font-normal leading-[normal] left-[86.77px] text-[#92958c] text-[7.385px] top-[56px] whitespace-nowrap" data-node-id="305:5100" style={{ fontVariationSettings: '"wdth" 100' }}>
+                Lesson 14 of 18
+              </p>
+              <div className="absolute h-[4.923px] left-[86.77px] overflow-clip rounded-[60.923px] top-[74.46px] w-[110.769px]" data-node-id="305:5101" data-name="Frame">
+                <div aria-hidden={true} className="absolute bg-[#ede6d7] inset-0 pointer-events-none rounded-[60.923px]" />
+                <div className="absolute bg-[#086b68] h-[4.923px] left-0 rounded-[60.923px] top-0 w-[86.154px]" data-node-id="305:5102" data-name="Rectangle" />
+                <div className="absolute inset-0 pointer-events-none rounded-[inherit] shadow-[inset_-2.462px_-2.462px_4.923px_0px_#ffffffd9,inset_2.462px_2.462px_4.923px_0px_#b0a38c6b]" />
+              </div>
+            </div>
+            <p className="[word-break:break-word] absolute font-['Manrope'] font-extrabold font-extrabold leading-[normal] left-[14.77px] text-[#252a28] text-[9.846px] top-[310.15px] whitespace-nowrap" data-node-id="305:5103">
+              Recommended Courses
+            </p>
+            <div className="absolute bg-[#faf6ee] border-[#ffffffb3] border-[0.615px] border-solid h-[120.615px] left-[14.77px] overflow-clip rounded-[12.308px] shadow-[4.923px_4.923px_11.077px_0px_#b5a89161,-4.308px_-4.308px_8.615px_0px_#ffffffeb] top-[331.08px] w-[99.692px]" data-node-id="305:5104" data-name="Frame">
+              <div className="absolute h-[59.077px] left-[6.77px] rounded-[8.615px] top-[6.77px] w-[84.923px]" data-node-id="305:5105" data-name="slot/thumb_code">
+                <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none rounded-[8.615px] size-full" src={imgSlotThumbCode} />
+              </div>
+              <p className="[word-break:break-word] absolute font-['Manrope'] font-extrabold font-extrabold h-[12.308px] leading-[normal] left-[6.77px] text-[#252a28] text-[8.615px] top-[73.23px] w-[84.923px]" data-node-id="305:5106">
+                Python Basics
+              </p>
+              <p className="[word-break:break-word] absolute font-['Roboto'] font-normal font-normal leading-[normal] left-[6.77px] text-[#92958c] text-[6.769px] top-[99.08px] whitespace-nowrap" data-node-id="305:5107" style={{ fontVariationSettings: '"wdth" 100' }}>
+                22 Lessons · 4.9★
+              </p>
+            </div>
+            <div className="absolute bg-[#faf6ee] border-[#ffffffb3] border-[0.615px] border-solid h-[120.615px] left-[125.54px] overflow-clip rounded-[12.308px] shadow-[4.923px_4.923px_11.077px_0px_#b5a89161,-4.308px_-4.308px_8.615px_0px_#ffffffeb] top-[331.08px] w-[99.692px]" data-node-id="305:5108" data-name="Frame">
+              <div className="absolute h-[59.077px] left-[6.77px] rounded-[8.615px] top-[6.77px] w-[84.923px]" data-node-id="305:5109" data-name="slot/thumb_data">
+                <img alt="" className="absolute inset-0 max-w-none object-cover pointer-events-none rounded-[8.615px] size-full" src={imgSlotThumbData} />
+              </div>
+              <p className="[word-break:break-word] absolute font-['Manrope'] font-extrabold font-extrabold h-[12.308px] leading-[normal] left-[6.77px] text-[#252a28] text-[8.615px] top-[73.23px] w-[84.923px]" data-node-id="305:5110">
+                Data Analytics
+              </p>
+              <p className="[word-break:break-word] absolute font-['Roboto'] font-normal font-normal leading-[normal] left-[6.77px] text-[#92958c] text-[6.769px] top-[99.08px] whitespace-nowrap" data-node-id="305:5111" style={{ fontVariationSettings: '"wdth" 100' }}>
+                16 Lessons · 4.8★
+              </p>
+            </div>
+            <div className="absolute bg-[var(--ln-surface-raised,#faf6ee)] border-[#ffffffbf] border-[0.615px] border-solid content-stretch flex h-[40.615px] items-center justify-between left-[9.85px] px-[11.077px] rounded-[14.769px] shadow-[4.923px_4.923px_11.077px_0px_#b5a89161,-4.308px_-4.308px_8.615px_0px_#ffffffeb] top-[462.77px] w-[220.308px]" data-node-id="305:5112" data-name="LN/Bottom Nav">
+              <div className="bg-[#086b681f] content-stretch flex flex-col gap-[2.462px] items-center justify-center overflow-clip px-[6.154px] py-[3.692px] relative rounded-[8.615px] shrink-0" data-node-id="I305:5112;287:3496" data-name="Home">
+                <div className="relative shrink-0 size-[9.846px]" data-node-id="I305:5112;287:3497" data-name="Vector">
+                  <div className="absolute inset-[-7.69%_-5.63%_-5.62%_-5.63%]">
+                    <img alt="" className="block max-w-none size-full" src={imgVector} />
+                  </div>
+                </div>
+                <p className="[word-break:break-word] font-['Manrope'] font-extrabold font-extrabold leading-[normal] relative shrink-0 text-[6.154px] text-[color:var(--ln-primary,#086b68)] whitespace-nowrap" data-node-id="I305:5112;287:3498">
+                  Home
+                </p>
+              </div>
+              <div className="content-stretch flex flex-col gap-[2.462px] items-center justify-center overflow-clip px-[6.154px] py-[3.692px] relative rounded-[8.615px] shrink-0" data-node-id="I305:5112;287:3499" data-name="Explore">
+                <div className="relative shrink-0 size-[9.846px]" data-node-id="I305:5112;287:3500" data-name="Vector">
+                  <div className="absolute inset-[-5.63%]">
+                    <img alt="" className="block max-w-none size-full" src={imgVector1} />
+                  </div>
+                </div>
+                <p className="[word-break:break-word] font-['Manrope'] font-semibold font-semibold leading-[normal] relative shrink-0 text-[6.154px] text-[color:var(--ln-muted,#92958c)] whitespace-nowrap" data-node-id="I305:5112;287:3501">
+                  Explore
+                </p>
+              </div>
+              <div className="content-stretch flex flex-col gap-[2.462px] items-center justify-center overflow-clip px-[6.154px] py-[3.692px] relative rounded-[8.615px] shrink-0" data-node-id="I305:5112;287:3502" data-name="Learn">
+                <div className="relative shrink-0 size-[9.846px]" data-node-id="I305:5112;287:3503" data-name="Vector">
+                  <div className="absolute inset-[-7.46%_-5.63%_-5.85%_-5.63%]">
+                    <img alt="" className="block max-w-none size-full" src={imgVector2} />
+                  </div>
+                </div>
+                <p className="[word-break:break-word] font-['Manrope'] font-semibold font-semibold leading-[normal] relative shrink-0 text-[6.154px] text-[color:var(--ln-muted,#92958c)] whitespace-nowrap" data-node-id="I305:5112;287:3504">
+                  Learn
+                </p>
+              </div>
+              <div className="content-stretch flex flex-col gap-[2.462px] items-center justify-center overflow-clip px-[6.154px] py-[3.692px] relative rounded-[8.615px] shrink-0" data-node-id="I305:5112;287:3505" data-name="Practice">
+                <div className="relative shrink-0 size-[9.846px]" data-node-id="I305:5112;287:3506" data-name="Vector">
+                  <div className="absolute inset-[-5.63%]">
+                    <img alt="" className="block max-w-none size-full" src={imgVector3} />
+                  </div>
+                </div>
+                <p className="[word-break:break-word] font-['Manrope'] font-semibold font-semibold leading-[normal] relative shrink-0 text-[6.154px] text-[color:var(--ln-muted,#92958c)] whitespace-nowrap" data-node-id="I305:5112;287:3507">
+                  Practice
+                </p>
+              </div>
+              <div className="content-stretch flex flex-col gap-[2.462px] items-center justify-center overflow-clip px-[6.154px] py-[3.692px] relative rounded-[8.615px] shrink-0" data-node-id="I305:5112;287:3508" data-name="Profile">
+                <div className="relative shrink-0 size-[9.846px]" data-node-id="I305:5112;287:3509" data-name="Vector">
+                  <div className="absolute inset-[-5.63%_-5.63%_0_-5.63%]">
+                    <img alt="" className="block max-w-none size-full" src={imgVector4} />
+                  </div>
+                </div>
+                <p className="[word-break:break-word] font-['Manrope'] font-semibold font-semibold leading-[normal] relative shrink-0 text-[6.154px] text-[color:var(--ln-muted,#92958c)] whitespace-nowrap" data-node-id="I305:5112;287:3510">
+                  Profile
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div className="absolute bg-[#202523] h-[16px] left-[96px] rounded-[999px] top-[20px] w-[72px]" data-node-id="305:5113" data-name="Dynamic Island" />
+      </div>
+    </div>
+  );
+}

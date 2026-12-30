@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    background-color: #18181b;
+  }
+
+  body {
+    margin: 0;
+    overflow-x: hidden;
+    font-family: "Inter", system-ui, -apple-system, sans-serif;
+  }
+
+  a:focus-visible,
+  button:focus-visible {
+    outline: 2px solid #67e8f9;
+    outline-offset: 3px;
+  }
+}
+
+.portfolio-artboard-root {
+  width: 1440px;
+  transform-origin: top left;
+}
+
+.interactive-hotspot {
+  transition-property: transform, box-shadow, background-color, border-color, opacity;
+  transition-duration: 180ms;
+  transition-timing-function: cubic-bezier(0.2, 0, 0, 1);
+}
+
+.interactive-hotspot:hover {
+  transform: translateY(-2px);
+}
+
+.interactive-hotspot:active {
+  transform: scale(0.96);
+}
+
+.dock-btn {
+  transition-property: transform, background-color, color, border-color, box-shadow;
+  transition-duration: 160ms;
+  transition-timing-function: cubic-bezier(0.2, 0, 0, 1);
+}
+
+.dock-btn:active {
+  transform: scale(0.96);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .interactive-hotspot,
+  .dock-btn {
+    transition: none;
+  }
+}
