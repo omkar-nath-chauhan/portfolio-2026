@@ -1,0 +1,24 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="72" height="72" viewBox="0 0 72 72" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Frame" filter="url(#filter0_ii_0_13)">
+<rect width="72" height="72" rx="36" fill="#EDE6D7"/>
+<path id="Vector" d="M40.5014 40.7647L45 45M34.8782 27C36.9656 27.0014 38.967 27.7833 40.4422 29.1737C41.9175 30.5641 42.7458 32.4491 42.7451 34.4144C42.7443 36.3797 41.9146 38.2642 40.4383 39.6536C38.962 41.043 36.96 41.8235 34.8725 41.8235C32.7851 41.8235 30.7831 41.043 29.3068 39.6536C27.8305 38.2642 27.0007 36.3797 27 34.4144C26.9993 32.4491 27.8276 30.5641 29.3028 29.1737C30.7781 27.7833 32.7795 27.0014 34.8669 27H34.8782Z" stroke-width="2" stroke="#086B68"/>
+</g>
+<defs>
+<filter id="filter0_ii_0_13" x="-4" y="-4" width="80" height="80" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dx="4" dy="4"/>
+<feGaussianBlur stdDeviation="4"/>
+<feComposite in2="hardAlpha" operator="arithmetic" k2="-1" k3="1"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.69 0 0 0 0 0.64 0 0 0 0 0.55 0 0 0 0.42 0"/>
+<feBlend mode="normal" in2="shape" result="effect1_innerShadow_0_13"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dx="-4" dy="-4"/>
+<feGaussianBlur stdDeviation="4"/>
+<feComposite in2="hardAlpha" operator="arithmetic" k2="-1" k3="1"/>
+<feColorMatrix type="matrix" values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0.85 0"/>
+<feBlend mode="normal" in2="effect1_innerShadow_0_13" result="effect2_innerShadow_0_13"/>
+</filter>
+</defs>
+</svg>

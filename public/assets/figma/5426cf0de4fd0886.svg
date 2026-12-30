@@ -1,0 +1,11 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="330" height="66" viewBox="0 0 330 66" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Frame">
+<rect x="0.5" y="0.5" width="329" height="65" rx="21.5" fill="#F7EBDD"/>
+<rect x="0.5" y="0.5" width="329" height="65" rx="21.5" stroke="#E2D0BC"/>
+<rect id="Rectangle" x="118" y="11" width="96" height="44" rx="22" fill="#253D63"/>
+<circle id="Ellipse" cx="43" cy="33" r="7" fill="#253D63" fill-opacity="0.25"/>
+<circle id="Ellipse_2" cx="123" cy="33" r="7" fill="#FFB84D"/>
+<circle id="Ellipse_3" cx="203" cy="33" r="7" fill="#253D63" fill-opacity="0.25"/>
+<circle id="Ellipse_4" cx="283" cy="33" r="7" fill="#253D63" fill-opacity="0.25"/>
+</g>
+</svg>

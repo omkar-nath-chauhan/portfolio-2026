@@ -1,0 +1,19 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="68" height="87.5" viewBox="0 0 68 87.5" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Sticker &#226;&#128;&#148; Mascot Mini Portrait Card">
+<path id="tail" d="M18 14.5H32L23 2.5L18 14.5Z" fill="white" stroke-width="2.5" stroke-linecap="round" stroke="#1A151B"/>
+<g id="Card Body">
+<rect x="1.5" y="15" width="65" height="57" rx="8.5" fill="white"/>
+<rect x="1.5" y="15" width="65" height="57" rx="8.5" stroke="#1A151B" stroke-width="3"/>
+<rect id="Inner Bg" x="7" y="20.5" width="54" height="46" rx="4" fill="#F0F5EB"/>
+<g id="Ellipse">
+<ellipse cx="34" cy="47.5" rx="15" ry="14" fill="#FAD6B8"/>
+<mask id="stroke0_0_27" fill="white">
+<path d="M49 47.5C49 55.232 42.2843 61.5 34 61.5C25.7157 61.5 19 55.232 19 47.5C19 39.768 25.7157 33.5 34 33.5C42.2843 33.5 49 39.768 49 47.5Z"/>
+</mask>
+<ellipse cx="34" cy="47.5" rx="15" ry="14" stroke-width="4" stroke="#1A151B" mask="url(#stroke0_0_27)"/>
+</g>
+<rect id="Hair" x="19" y="31.5" width="30" height="10" rx="4" fill="#F5C747"/>
+<rect id="Beanie" x="17" y="23.5" width="34" height="12" rx="5" fill="#38B870"/>
+</g>
+</g>
+</svg>

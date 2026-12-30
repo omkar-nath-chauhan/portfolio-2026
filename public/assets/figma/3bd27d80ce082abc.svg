@@ -1,0 +1,15 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="128" height="128" viewBox="0 0 128 128" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="P7/App Icon">
+<rect width="128" height="128" rx="32" fill="url(#paint0_linear_0_51)"/>
+<circle id="Ellipse" cx="64" cy="64" r="42" fill="#FFB84D" fill-opacity="0.22"/>
+<circle id="Ellipse_2" cx="64" cy="64" r="31" fill="#FFB84D"/>
+<path id="Centered Play Glyph" d="M55 51L77 64L55 77V51Z" fill="#253D63"/>
+<circle id="Ellipse_3" cx="99.5" cy="29.5" r="7.5" fill="#EF725B"/>
+</g>
+<defs>
+<linearGradient id="paint0_linear_0_51" x1="-23.04" y1="30.72" x2="79.36" y2="107.52" gradientUnits="userSpaceOnUse">
+<stop stop-color="#253D63"/>
+<stop offset="1" stop-color="#1A2B48"/>
+</linearGradient>
+</defs>
+</svg>

@@ -1,0 +1,52 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1440" height="806" viewBox="0 0 1440 806" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Tech Frame &#38; Geometric Details" clip-path="url(#clip0_0_5)">
+<path id="Vector" d="M532 0H902L876 24L812 28L796 44H638L622 28L558 24L532 0Z" fill="#141422"/>
+<path id="Vector_2" d="M532 806H902L878 780L816 776L806 768H630L620 776L556 780L532 806Z" fill="#28282B"/>
+<path id="Vector_3" d="M0 278L42 320V484L14 514V726L0 740V278Z" fill="#141422"/>
+<path id="Vector_4" d="M1440 80L1422 98V296L1396 322V484L1440 528V80Z" fill="#141422"/>
+<path id="Vector_5" d="M55 29H77L88 46L77 63H55L44 46L55 29Z" stroke-width="10" stroke="white"/>
+<path id="Vector_6" d="M1361 29H1383L1394 46L1383 63H1361L1350 46L1361 29Z" stroke-width="10" stroke="white"/>
+<path id="Vector_7" d="M55 741H77L88 758L77 775H55L44 758L55 741Z" stroke-width="10" stroke="white"/>
+<path id="Vector_8" d="M1361 741H1383L1394 758L1383 775H1361L1350 758L1361 741Z" stroke-width="10" stroke="white"/>
+<path id="Vector_9" d="M994 30H1022L1046 56H1018L994 30Z" fill="#141422"/>
+<path id="Vector_10" d="M1050 30H1078L1102 56H1074L1050 30Z" fill="#141422"/>
+<path id="Vector_11" d="M1106 30H1134L1158 56H1130L1106 30Z" fill="#141422"/>
+<path id="Vector_12" d="M1162 30H1190L1214 56H1186L1162 30Z" fill="#141422"/>
+<path id="Vector_13" d="M1218 30H1246L1270 56H1242L1218 30Z" fill="#141422"/>
+<path id="Vector_14" d="M1274 30H1302L1326 56H1298L1274 30Z" fill="#141422"/>
+<path id="Vector_15" d="M124 744H152L176 770H148L124 744Z" fill="#141422"/>
+<path id="Vector_16" d="M180 744H208L232 770H204L180 744Z" fill="#141422"/>
+<path id="Vector_17" d="M236 744H264L288 770H260L236 744Z" fill="#141422"/>
+<path id="Vector_18" d="M292 744H320L344 770H316L292 744Z" fill="#141422"/>
+<path id="Vector_19" d="M348 744H376L400 770H372L348 744Z" fill="#141422"/>
+<path id="Vector_20" d="M404 744H432L456 770H428L404 744Z" fill="#141422"/>
+<path id="Vector_21" d="M1018 744H1046L1022 770H994L1018 744Z" fill="#141422"/>
+<path id="Vector_22" d="M1074 744H1102L1078 770H1050L1074 744Z" fill="#141422"/>
+<path id="Vector_23" d="M1130 744H1158L1134 770H1106L1130 744Z" fill="#141422"/>
+<path id="Vector_24" d="M1186 744H1214L1190 770H1162L1186 744Z" fill="#141422"/>
+<path id="Vector_25" d="M1242 744H1270L1246 770H1218L1242 744Z" fill="#141422"/>
+<path id="Vector_26" d="M1298 744H1326L1302 770H1274L1298 744Z" fill="#141422"/>
+<path id="Vector_27" d="M1072 175H1334L1358 151H1440" stroke-width="2.5" stroke="white"/>
+<path id="Vector_28" d="M1072 180C1074.76 180 1077 177.761 1077 175C1077 172.239 1074.76 170 1072 170C1069.24 170 1067 172.239 1067 175C1067 177.761 1069.24 180 1072 180Z" fill="white"/>
+<path id="Vector_29" d="M0 647H82L108 623H372" stroke-width="2.5" stroke="white"/>
+<path id="Vector_30" d="M372 628C374.761 628 377 625.761 377 623C377 620.239 374.761 618 372 618C369.239 618 367 620.239 367 623C367 625.761 369.239 628 372 628Z" fill="white"/>
+<path id="Vector_31" d="M834 330H848L836 352H822L834 330Z" fill="white"/>
+<path id="Vector_32" d="M867 330H881L869 352H855L867 330Z" fill="white"/>
+<path id="Vector_33" d="M900 330H914L902 352H888L900 330Z" fill="white"/>
+<path id="Vector_34" d="M933 330H947L935 352H921L933 330Z" fill="white"/>
+<path id="Vector_35" d="M966 330H980L968 352H954L966 330Z" fill="white"/>
+<path id="Vector_36" d="M999 330H1013L1001 352H987L999 330Z" fill="white"/>
+<path id="Vector_37" d="M1032 330H1046L1034 352H1020L1032 330Z" fill="white"/>
+<path id="Vector_38" d="M1065 330H1079L1067 352H1053L1065 330Z" fill="white"/>
+<path id="Vector_39" d="M1098 330H1112L1100 352H1086L1098 330Z" fill="white"/>
+<path id="Vector_40" d="M1131 330H1145L1133 352H1119L1131 330Z" fill="white"/>
+<path id="Vector_41" d="M1164 330H1178L1166 352H1152L1164 330Z" fill="white"/>
+<path id="Vector_42" d="M1197 330H1314V352H1185L1197 330Z" fill="white"/>
+<path id="Vector_43" d="M1002 510H1306L1314 518V536L1306 544H1002L994 536V518L1002 510Z" fill="white"/>
+</g>
+<defs>
+<clipPath id="clip0_0_5">
+<rect width="1440" height="806" fill="white"/>
+</clipPath>
+</defs>
+</svg>

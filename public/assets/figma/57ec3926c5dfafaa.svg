@@ -1,0 +1,53 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="62" height="62" viewBox="0 0 62 62" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Learnova App Icon" filter="url(#filter0_dd_0_4)">
+<rect x="12" y="12" width="36" height="36" rx="9" fill="#FAF6EE"/>
+<circle id="Ellipse" cx="30" cy="30" r="13.2" fill="#F4BC65" fill-opacity="0.14"/>
+<g id="Left Page">
+<rect x="18.6" y="26.1" width="10.8" height="13.8" rx="2.1" fill="#F8F3E9"/>
+<rect x="19.35" y="26.85" width="9.3" height="12.3" rx="1.35" stroke="#F4BC65" stroke-opacity="0.28" stroke-width="1.5"/>
+</g>
+<g id="Right Page">
+<rect x="30.6" y="26.1" width="10.8" height="13.8" rx="2.1" fill="#F8F3E9"/>
+<rect x="31.35" y="26.85" width="9.3" height="12.3" rx="1.35" stroke="#F4BC65" stroke-opacity="0.28" stroke-width="1.5"/>
+</g>
+<g id="Spine">
+<rect x="29.1" y="26.7" width="1.8" height="12.9" rx="0.9" fill="#F4BC65"/>
+</g>
+<g id="L1">
+<rect x="20.7" y="29.7" width="6.3" height="1.05" rx="0.525" fill="#F4BC65"/>
+</g>
+<g id="L2">
+<rect x="20.7" y="32.4" width="4.8" height="1.05" rx="0.525" fill="#F4BC65"/>
+</g>
+<g id="R1">
+<rect x="33" y="29.7" width="6.3" height="1.05" rx="0.525" fill="#F4BC65"/>
+</g>
+<g id="R2">
+<rect x="33" y="32.4" width="4.8" height="1.05" rx="0.525" fill="#F4BC65"/>
+</g>
+<path id="Vector" d="M30 17.1L40.2 21.6L30 26.1L19.8 21.6L30 17.1Z" fill="#086B68"/>
+<g id="Cap Band">
+<rect x="25.2" y="23.7" width="9.6" height="3.3" rx="1.2" fill="#086B68"/>
+</g>
+<g id="Tassel Cord">
+<rect x="38.1" y="21.6" width="0.75" height="5.7" rx="0.375" fill="#F4BC65"/>
+</g>
+<ellipse id="Ellipse_2" cx="38.475" cy="28.05" rx="1.125" ry="1.35" fill="#F4BC65"/>
+</g>
+<defs>
+<filter id="filter0_dd_0_4" x="0" y="0" width="62" height="62" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dx="-4" dy="-4"/>
+<feGaussianBlur stdDeviation="4"/>
+<feColorMatrix type="matrix" values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0.9 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_0_4"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dx="4" dy="4"/>
+<feGaussianBlur stdDeviation="5"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.72 0 0 0 0 0.67 0 0 0 0 0.58 0 0 0 0.34 0"/>
+<feBlend mode="normal" in2="effect1_dropShadow_0_4" result="effect2_dropShadow_0_4"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect2_dropShadow_0_4" result="shape"/>
+</filter>
+</defs>
+</svg>

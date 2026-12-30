@@ -1,0 +1,14 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Microsoft PowerPoint Icon" clip-path="url(#clip0_0_6)">
+<path id="Vector" d="M32 1H8C4.13401 1 1 4.13401 1 8V32C1 35.866 4.13401 39 8 39H32C35.866 39 39 35.866 39 32V8C39 4.13401 35.866 1 32 1Z" fill="white" stroke-width="1.5" stroke="#8B5CF6"/>
+<path id="Vector_2" d="M32 20C32 25.2467 27.7467 29.5 22.5 29.5C17.2533 29.5 13 25.2467 13 20C13 14.7533 17.2533 10.5 22.5 10.5C27.7467 10.5 32 14.7533 32 20Z" stroke-width="2.2" stroke="#6D28D9"/>
+<path id="Vector_3" d="M22.5 10.5V20H32C32 17.4804 30.9991 15.0641 29.2175 13.2825C27.4359 11.5009 25.0196 10.5 22.5 10.5Z" fill="#A78BFA"/>
+<path id="Vector_4" d="M18.5 13H9.5C8.11929 13 7 14.1193 7 15.5V24.5C7 25.8807 8.11929 27 9.5 27H18.5C19.8807 27 21 25.8807 21 24.5V15.5C21 14.1193 19.8807 13 18.5 13Z" fill="#6D28D9"/>
+<path id="Vector_5" d="M11 15.8H14.5C16.3 15.8 17.3 16.7 17.3 18.3C17.3 19.9 16.2 20.9 14.4 20.9H13V24.2H11V15.8ZM13 17.5V19.3H14.2C15 19.3 15.4 18.9 15.4 18.4C15.4 17.8 15 17.5 14.2 17.5H13Z" fill="white"/>
+</g>
+<defs>
+<clipPath id="clip0_0_6">
+<rect width="40" height="40" fill="white"/>
+</clipPath>
+</defs>
+</svg>

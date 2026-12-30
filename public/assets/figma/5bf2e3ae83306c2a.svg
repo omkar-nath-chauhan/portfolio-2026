@@ -1,0 +1,13 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="526" height="154" viewBox="0 0 526 154" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Card Frame SVG" clip-path="url(#clip0_0_4)">
+<path id="Vector" d="M46 10H496L520 34V122L496 146H46V10Z" fill="#141422"/>
+<path id="Vector_2" d="M36 0H486L510 24V112L486 136H36V0Z" fill="#4C1D95" stroke-width="2.5" stroke="white"/>
+<path id="Vector_3" d="M21 32H93V104L79 118H7V46L21 32Z" fill="#141422"/>
+<path id="Vector_4" d="M14 25H86V97L72 111H0V39L14 25Z" fill="white"/>
+</g>
+<defs>
+<clipPath id="clip0_0_4">
+<rect width="526" height="154" fill="white"/>
+</clipPath>
+</defs>
+</svg>

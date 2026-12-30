@@ -1,0 +1,24 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="240" height="240" viewBox="0 0 240 240" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="P7/App Icon" filter="url(#filter0_d_0_29)">
+<rect x="36" y="18" width="168" height="168" rx="32" fill="url(#paint0_linear_0_29)"/>
+<circle id="Ellipse" cx="120" cy="102" r="55.125" fill="#FFB84D" fill-opacity="0.22"/>
+<circle id="Ellipse_2" cx="120" cy="102" r="40.6875" fill="#FFB84D"/>
+<path id="Centered Play Glyph" d="M108.188 84.9375L137.062 102L108.188 119.062V84.9375Z" fill="#253D63"/>
+<circle id="Ellipse_3" cx="166.594" cy="56.7188" r="9.84375" fill="#EF725B"/>
+</g>
+<defs>
+<filter id="filter0_d_0_29" x="0" y="0" width="240" height="240" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="18"/>
+<feGaussianBlur stdDeviation="18"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0.145098 0 0 0 0 0.239216 0 0 0 0 0.388235 0 0 0 0.22 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_0_29"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_0_29" result="shape"/>
+</filter>
+<linearGradient id="paint0_linear_0_29" x1="5.76" y1="58.32" x2="140.16" y2="159.12" gradientUnits="userSpaceOnUse">
+<stop stop-color="#253D63"/>
+<stop offset="1" stop-color="#1A2B48"/>
+</linearGradient>
+</defs>
+</svg>

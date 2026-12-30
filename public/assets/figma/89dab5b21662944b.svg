@@ -1,0 +1,9 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="96" height="86" viewBox="0 0 96 86" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Frame">
+<path id="Vector" d="M16 10H68C75.7 10 82 16.3 82 24V28L91 21L82 39V60C82 67.7 75.7 74 68 74H16C8.3 74 2 67.7 2 60V24C2 16.3 8.3 10 16 10Z" fill="white"/>
+<path id="Vector_2" d="M66 18H18C14.6863 18 12 20.6863 12 24V58C12 61.3137 14.6863 64 18 64H66C69.3137 64 72 61.3137 72 58V24C72 20.6863 69.3137 18 66 18Z" fill="#F8FAFC" stroke-width="2.2" stroke="#1E1E24"/>
+<path id="Vector_3" d="M35 24H21C19.3431 24 18 25.3431 18 27V53C18 54.6569 19.3431 56 21 56H35C36.6569 56 38 54.6569 38 53V27C38 25.3431 36.6569 24 35 24Z" fill="#E2E8F0" stroke-width="1.5" stroke="#1E1E24"/>
+<path id="Vector_4" d="M63 24H45C43.3431 24 42 25.3431 42 27V35C42 36.6569 43.3431 38 45 38H63C64.6569 38 66 36.6569 66 35V27C66 25.3431 64.6569 24 63 24Z" fill="#7C3AED"/>
+<path id="Vector_5" d="M63 42H45C43.3431 42 42 43.3431 42 45V53C42 54.6569 43.3431 56 45 56H63C64.6569 56 66 54.6569 66 53V45C66 43.3431 64.6569 42 63 42Z" fill="#14B8A6"/>
+</g>
+</svg>
